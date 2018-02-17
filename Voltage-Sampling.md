@@ -1,4 +1,4 @@
-![Danger_electricity](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png)
+<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png" width="100"  />
 DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  DO NOT PROCEED UNLESS YOU KNOW WHAT YOU ARE DOING.  WE WILL NOT BE RESPONSIBLE FOR ANY DAMAGE OR LOSS.
 
 ***
