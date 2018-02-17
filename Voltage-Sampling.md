@@ -1,3 +1,8 @@
+![Danger_electricity](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png)
+DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  DO NOT PROCEED UNLESS YOU KNOW WHAT YOU ARE DOING.  WE WILL NOT BE RESPONSIBLE FOR ANY DAMAGE OR LOSS.
+
+***
+
 The simplest thing to test is the voltage sampling.  Here is the design in the schematic:
 
 ***
