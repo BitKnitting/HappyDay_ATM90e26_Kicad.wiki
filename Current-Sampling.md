@@ -12,5 +12,6 @@ Here is an image of the current sampling section in the Kicad schematic:
 ![Current Sampling section of Kicad schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/current_sampling_Kicad.png)
 ***
 [Tisham](https://github.com/whatnick?tab=repositories) noted to us:  *I designed the 12ohm multiplier resistor to be at the limit of the 600mV RMS input limit of the ATM90E26.*   
+  
 The CT plugs into a TRS 3.5mm audio jack
 ![TRS 3.5mm audio jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/TRS_connector.png)
