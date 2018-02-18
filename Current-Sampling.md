@@ -16,5 +16,12 @@ Here is an image of the current sampling section in the Kicad schematic:
 The CT plugs into a TRS 3.5mm audio jack
 ![TRS 3.5mm audio jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/TRS_connector.png)
 
+***
+
+Our test setup included:
+* The [YHDC SCT-013-000](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/yhdc-ct-sensor-report).  We're using this one because it is common in DIY projects.  This particular CT has a current range of 0 to 100A.  (Most?) houses in NA can whip out up to 200A.  However, reading [comments on the Open Energy Monitor Forums](https://community.openenergymonitor.org/t/200-amp-current-sensors/3122) makes us think 100A max will be fine.  So for now, we'll continue using this CT.    
+* A splitter that we discussed in a [blog post](https://bitknitting.wordpress.com/2017/10/07/trying-out-the-atm90e26-featherwing/).  The CT is snapped onto one of the power lines.
+* A lamp plugged into the splitter: ![test lamp](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/test_lamp.jpg)
+  
 Here is an image of the scope reading we got when probing TP6 (I1P_0) and TP7 (I1N_0):
 ![Current scope test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/scope_current_IP0_andIP1.png)
