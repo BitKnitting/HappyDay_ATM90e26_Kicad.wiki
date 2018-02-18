@@ -15,3 +15,6 @@ Here is an image of the current sampling section in the Kicad schematic:
   
 The CT plugs into a TRS 3.5mm audio jack
 ![TRS 3.5mm audio jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/TRS_connector.png)
+
+Here is an image of the scope reading we got when probing TP6 (I1P_0) and TP7 (I1N_0):
+![Current scope test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/scope_current_IP0_andIP1.png)
