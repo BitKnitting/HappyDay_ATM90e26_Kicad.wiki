@@ -1,4 +1,11 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  WE WILL NOT BE RESPONSIBLE FOR ANY DAMAGE OR LOSS.
 ***
+We use an Adafruit Feather as the microcontroller.  The Feather's job is to request energy readings over SPI and then send the readings to the web server using mqtt.  Our goal is to be able to support:
+* [LoRa Feather](https://www.adafruit.com/product/3178)
+* [Feather Huzzah](https://www.adafruit.com/product/2821)  
+  
 The PCB has holes laid out for an Adafruit feather:
-![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_on_PCB.jpg)
+![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_on_PCB.jpg)  
+  
+Here is an image of the pin out from the schematic:
+![Feather pins from Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_pins_Schematic.png)
