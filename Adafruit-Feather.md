@@ -10,8 +10,8 @@ The PCB has holes laid out for an Adafruit feather:
 Here is an image of the pin out from the schematic:
 ![Feather pins from Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_pins_Schematic.png)
 ***
-#Feather SPI TEST
-##Circuit Python
+# Feather SPI TEST
+## Circuit Python
 We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.  The install steps include:
 * Download the latest stable bin.  We downloaded 2.2.3.
 * Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
