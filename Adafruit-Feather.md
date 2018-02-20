@@ -26,3 +26,19 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 * Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
 cp -X foo.mpy /Volumes/CIRCUITPY  
 cp -rX folder_to_copy /Volumes/CIRCUITPY   
+## Circuit Python Libraries  
+Two libraries are needed:
+* spi_device.mpy 
+* HappyDay_atm90e26.mpy
+The libries can be found at [this GitHub location](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython).   
+  
+Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
+mkdir /Volumes/CIRCUITPY/lib  
+cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
+cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
+  
+
+
+ 
+
+  
