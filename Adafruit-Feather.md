@@ -10,4 +10,14 @@ The PCB has holes laid out for an Adafruit feather:
 Here is an image of the pin out from the schematic:
 ![Feather pins from Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_pins_Schematic.png)
 ***
-We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.
+We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.  The install steps include:
+* Download the latest stable bin.  We downloaded 2.2.3.
+* Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
+* Restart the Feather.  
+* At this point in time, the amount of Flash on the Feather is limited.  Because the Mac OS's File Finder adds a bunch of "goo files," it is a good idea to stop the Mac from this madness:
+  *  ls -l /Volumes  
+mdutil -i off /Volumes/CIRCUITPY  
+cd /Volumes/CIRCUITPY  
+rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
+mkdir .fseventsd  
+touch .fseventsd/no_log .metadata_never_index .Trashes  
