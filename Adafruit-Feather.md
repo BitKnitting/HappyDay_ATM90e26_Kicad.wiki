@@ -29,13 +29,18 @@ cp -rX folder_to_copy /Volumes/CIRCUITPY
 ## Circuit Python Libraries  
 Two libraries are needed:
 * spi_device.mpy 
-* HappyDay_atm90e26.mpy
+* HappyDay_atm90e26.mpy  
 The libries can be found at [this GitHub location](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython).   
   
 Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
 mkdir /Volumes/CIRCUITPY/lib  
 cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
 cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
+## Test app
+We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
+cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
+renaming the file main.py so that it will run on boot.
+We ran  as [a saleae logic analyzer](https://www.saleae.com/) captured the SPI traffic.
   
 
 
