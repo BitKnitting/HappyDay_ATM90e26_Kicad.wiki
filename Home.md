@@ -5,6 +5,10 @@ Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files]
 ***
 The Biggest Greenie Hardware sits inside a home's circuit breaker panel.  It uses two Current Transformers to monitor energy use.  Voltage is measured and the hardware is powered by attaching the monitor into a circuit breaker slot.  We are currently focused on North American homes which use [three wire single phase wiring](https://bitknitting.wordpress.com/2017/10/24/challenge-monitoring-three-wire-single-phased-system/).
 ***
+[Front PCB - large image](https://drive.google.com/open?id=1PQTc7z2Pr_iqLUta63RH_sHkBGognM0Q)
+![Front PCB Energy Montior](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/front_PCB_itemized.png)
+***
+
 [Top Level Schematic - large image](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) 
    
 ![Energy Monitor Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_top_sheet.png)
