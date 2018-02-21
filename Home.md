@@ -6,7 +6,10 @@ Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files]
 [Top Level Schematic - large image](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) 
    
 ![Energy Monitor Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_top_sheet.png)
- 
+See the wiki pages for the subsections:  
+* [Sample Current](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Current-Sampling)
+* [Sample Voltage](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Voltage-Sampling)
+* [120VAC -> 3.3VDC Power](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/DC-Power-Supply)
 
 Here is an image of the three PCBs OSH Park sent us using the [Kicad files](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/tree/version_B):
 ![3rd Try OSHPark PCBs](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/PCBs_from_OSHPark_3rdTry.jpg)
