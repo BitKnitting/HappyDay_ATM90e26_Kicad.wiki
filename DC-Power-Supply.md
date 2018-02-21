@@ -22,4 +22,6 @@ an increase in output voltage, which may rise to typically double the specified 
 ***
 
 Which is this section of the layout:
-![PCB Layout - first pins of the ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/PCB_Layout_first_atm90e26_pins.png)
+![PCB Layout - first pins of the ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/PCB_Layout_first_atm90e26_pins.png) 
+  
+We put on too much soldering paste when we reflowed the chip onto the PCB.
