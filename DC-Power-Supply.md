@@ -3,7 +3,7 @@
 ***
 
 The ATM90e26's and the Feather use 3.3VDC power.  To get 3.3VDC power, one of the L Lines and the N line acts as input into a SMPS - [the RAC03-3.3SGA AC/DC Power supply](https://www.recom-power.com/pdf/Powerline-AC-DC/RAC03-GA.pdf):![RAC03-3.3SGA AC/DC Power supply part of Kicad schematic.](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/RAC03-3.3SGA.png)  
-As we read [Skippy’s Random Ramblings](https://skippy.org.uk/quick-look-at-the-hlk-pm01/), we decided on the RAC03-3.3SGA.  The SMPS had passed the "important" safety tests (discussed in [this video](https://www.digikey.com/en/ptm/c/cui-inc/power-supply-safety-standards-agencies-and-marks).  
+As we read [Skippy’s Random Ramblings](https://skippy.org.uk/quick-look-at-the-hlk-pm01/), we decided on the RAC03-3.3SGA.  The SMPS had passed the "important" safety tests (discussed in [this video](https://www.digikey.com/en/ptm/c/cui-inc/power-supply-safety-standards-agencies-and-marks)).  
   
 The values for the capacitors come from [the RAC03-GA data sheet](https://www.recom-power.com/pdf/Powerline-AC-DC/RAC03-GA.pdf).
   
