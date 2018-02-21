@@ -3,7 +3,7 @@ Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files]
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  KNOW THE RISKS.  IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 
 ***
-[Top Level Schematic](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) 
+[Top Level Schematic - large image](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) 
    
 ![Energy Monitor Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_top_sheet.png)
  
