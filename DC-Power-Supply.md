@@ -10,6 +10,7 @@ The values for the capacitors come from [the RAC03-GA data sheet](https://www.re
   
 If all is well, the green LED lights up.  
 ***
+## Isolate ATM90E26 3.3VDC from Feather 3.3VDC
 The next step is to isolate the DC power used by the atm90e26's from the microcontroller using the [CME0303S3C](https://power.murata.com/data/power/ncl/kdc_cme.pdf) chip.
 ![cme0303S3C](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/cme0303S3C.png)  
 
