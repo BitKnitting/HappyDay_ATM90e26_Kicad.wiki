@@ -10,6 +10,8 @@ The Biggest Greenie Hardware sits inside a home's circuit breaker panel.  It use
 ***
 [Back PCB - large image](https://drive.google.com/open?id=1Ei516Q6c-sq7-sxoFC_u294cFpByhKZa)
 ![Back of PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/back_PCB_itemized.png)
+***
+
 [Top Level Schematic - large image](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) 
    
 ![Energy Monitor Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_top_sheet.png)
