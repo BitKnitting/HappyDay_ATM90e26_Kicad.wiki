@@ -2,7 +2,7 @@
 
 ***
 
-The ATM90e26's and the Feather use 3.3VDC power.  To get to 3.3VDC power, 120VAC goes through [the RAC03-3.3SGA AC/DC Power supply](https://www.recom-power.com/pdf/Powerline-AC-DC/RAC03-GA.pdf):![RAC03-3.3SGA AC/DC Power supply part of Kicad schematic.](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/RAC03-3.3SGA.png)
+The ATM90e26's and the Feather use 3.3VDC power.  To get 3.3VDC power, one of the L Lines and the N line acts as input into a SMPS.[the RAC03-3.3SGA AC/DC Power supply](https://www.recom-power.com/pdf/Powerline-AC-DC/RAC03-GA.pdf):![RAC03-3.3SGA AC/DC Power supply part of Kicad schematic.](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/RAC03-3.3SGA.png)
   
 If all is well, the green LED lights up.  
 ***
