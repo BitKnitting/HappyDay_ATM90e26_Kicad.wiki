@@ -4,7 +4,8 @@ Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files]
 
 ***
 [This link](https://drive.google.com/open?id=1my07OGK1IUzoWE8hxiWW_rHqzjjxHwYK) shows a larger image of the top page of the schematic.
-<p align="center"><br><b>Top Level Schematic</b></p>   
+<p align="center"><br><b>Top Level Schematic</b></p>  
+   
 ![Energy Monitor Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_top_sheet.png)
  
 
