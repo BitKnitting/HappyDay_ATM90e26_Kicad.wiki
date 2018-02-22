@@ -6,6 +6,6 @@
 * [Voltage Sampling](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Voltage-Sampling)
 * [Current Sampling](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Current-Sampling)
 ## Metering & mqtt
-* ATM90E26
+* [ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/ATM90E26)
 * SPI
-* Feather
+* [Adafruit Feather](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Adafruit-Feather)
