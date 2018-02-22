@@ -6,8 +6,10 @@ Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files]
 # Thanks To Those That Went Before
 ## [whatnick](https://github.com/whatnick)
 This design is a direct evolution of [whatnick's (Tisham Dhar)](https://github.com/whatnick) work.  We encourage you to use his products and learn from the excellent work he has done.  We see Tisham as "the teacher" whereas we are the students.
-## Open Energy Monitor
-# The Biggest Greenie
+## [Open Energy Monitor Project](https://openenergymonitor.org/)
+The Open Energy Monitor project is an excellent community, learning, and product resource.  The people in running this project as well as the community is very knowledgeable on the hardware and software designs and implementations.  We are very grateful for the detailed, kind accuracy of responses to the questions we have asked as well as the in-depth learning material available.
+
+# The Biggest Greenie Hardware
 The Biggest Greenie Hardware sits inside a home's circuit breaker panel.  It uses two Current Transformers to monitor energy use.  Voltage is measured and the hardware is powered by attaching the monitor into a circuit breaker slot.  We are currently focused on North American homes which use [three wire single phase wiring](https://bitknitting.wordpress.com/2017/10/24/challenge-monitoring-three-wire-single-phased-system/).  
   
 The Kicad files are located at [this GitHub location](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/tree/version_B).
