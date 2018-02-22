@@ -1,7 +1,8 @@
-## The Biggest Greenie
+# The Biggest Greenie
 * [Project Overview](https://bitknitting.github.io/)
 * [Game Website](https://happyday.pagekite.me)
   * [Raspberry Pi Web Site Tech](https://github.com/BitKnitting/HappyDay_BiggestGreenie_web_server/wiki)
+# Hardware
 ## Intro
 * [Hardware Overview](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki)
 ## AC -> DC Power
