@@ -20,11 +20,6 @@ The Kicad files are located at [this GitHub location](https://github.com/BitKnit
 ***
 [Metering Part of Schematic - large image](https://drive.google.com/open?id=1rUT9NB-i39YuWtgvUp0CuaDVDCbWLvl5)
 ![Meter Part of Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Schematic_meter_sheet.png)
-***
 
 
-See the wiki pages for the subsections:  
-* [Sample Current](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Current-Sampling)
-* [Sample Voltage](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Voltage-Sampling)
-* [120VAC -> 3.3VDC Power](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/DC-Power-Supply)
 
