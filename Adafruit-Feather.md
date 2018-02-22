@@ -41,6 +41,9 @@ We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_Circu
 cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
 renaming the file main.py so that it will run on boot.
 We ran  as [a saleae logic analyzer](https://www.saleae.com/) captured the SPI traffic.
+***
+![Logic analyzer error](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Logic_analyzer_error.png)
+
   
 
 
