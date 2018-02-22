@@ -17,7 +17,7 @@ The next step is to isolate the DC power used by the atm90e26's from the microco
 When testing the power value of 3.3_REG_A without a load, we received a value of 5.2VDC.  Then a kind person on Reddit noted the data sheet states (p. 6):  *The minimum load to meet datasheet specification is 10% of the full rated load across the specified input voltage range. Lower than 10% minimum loading will result in
 an increase in output voltage, which may rise to typically double the specified output voltage if the output load falls to less than 5%*.  It is a Happy Day when the unexpected becomes the expected through learning.
 ## Debugging
-(2/21/2018) - Found a short.  Took off the ATM90E26:
+#### Fixed: (2/21/2018) - Found a short.  Took off the ATM90E26:
 ![ATM96E26 chip removed from PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/atm90e26_short_circuit_solder.png)
 ***
 Which is this section of the layout:  
