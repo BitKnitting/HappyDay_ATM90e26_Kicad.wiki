@@ -4,13 +4,11 @@
 Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
 ***
 # Current Transformers
-For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small hole diameter (13mm).  The power wires coming into a house in North America are much thicker:
+For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small outer hole diameter (13mm).  The power wires coming into a house in North America have a hole diameter that is slightly bigger than 15mm (we measured our lines with a calliper):
 ![power wires coming into North American house](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Power_wires_coming_into_house.png)   
   The power comes into a house through two hot wires ("legs" L0 and L1), and a neutral (N). 
  
-We learned the basics of circuit design for current measurements from [the Open Energy Monitor project](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino):
-![OEM Current Sampling Using Arduino Circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Arduino_AC_current_input_A.png)
-OEM does a great job explaining the role of the CT (Current Transformer) and the burden resistor.  The role of the capacitor - C1 - gave us a moment  to review what we have learned about low pass filters based on our evolving knowledge about AC vs. DC voltage.  What C1 (obviously for most of you!) does is filter out the (much higher frequency) AC signal.  Now the DC signal - which is what we measure - can pass through. For more info on getting rid of DC noise, Google “high pass filter” or “DC blocking circuit."
+
 ***
 We're using the atm90e26 to read in current samples.  Pins 10 and 11 of the atm90e26 (the current reading inputs for I1P and I1N) are **differential inputs**. The current samples are not assumed to be pre-processed through a voltage divider, as is the case if we were using an Arduino. 
 
