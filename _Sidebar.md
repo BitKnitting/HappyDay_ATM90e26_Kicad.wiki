@@ -5,8 +5,8 @@
 ## Hardware
 ### Intro
 * [Hardware Overview](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki)
-### AC -> DC Power
-* [Power Supply](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/DC-Power-Supply)
+### Power and Sampling
+* [Power](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/DC-Power-Supply)
 ### Sampling
 * [Voltage Sampling](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Voltage-Sampling)
 * [Current Sampling](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Current-Sampling)
