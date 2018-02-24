@@ -4,7 +4,8 @@
 Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
 ***
 # Current Transformers
-We have been using [model SCT-013-000 YHDC Current Transformer](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/files/Yhdc_CT_Report_(Iss_6).pdf). 
+For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small hole diameter (13mm).  The power wires coming into a house in North America are much thicker:
+![power wires coming into North American house](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Power_wires_coming_into_house.png).  The power comes into our house on four wires: Two hot wires ("legs" L0 and L1), a neutral (N), and a ground. 
  
 We learned the basics of circuit design for current measurements from [the Open Energy Monitor project](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino):
 ![OEM Current Sampling Using Arduino Circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Arduino_AC_current_input_A.png)
