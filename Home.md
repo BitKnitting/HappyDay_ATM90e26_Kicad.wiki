@@ -1,6 +1,6 @@
 Welcome to the wiki for The Biggest Greenie Hardware.  Besides [the Kicad files](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad), we wanted to give extra details on what we have done and what we have learned through this wiki.
 
-<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  KNOW THE RISKS.  IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
+<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  KNOW THE RISKS.  IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 
 ***
 # Thanks To Those That Went Before
