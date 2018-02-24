@@ -2,7 +2,7 @@
 ***
 The North American Power comes into homes using three wires, two hot (L0, L1) and neutral (N):![North American 120V x 2 Power source](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/240VAC_in_from_transformer.png)
 ***
-L0 and L1 are sampled after going through
+L0 and L1 are sampled after going through a voltage divider:  
 ![voltage divider](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Voltage_sampling_voltage_divider.png)
 
 The simplest thing to test is the voltage sampling.  Here is the schematic design:
