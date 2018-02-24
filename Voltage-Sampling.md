@@ -10,7 +10,5 @@ The Voltage Sampling section of the schematic:
 
 ***
 
-Here is an image of the test setup:
-![Image of Voltage Sampling test setup](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Voltage_sampling_test_setup.png)
-
-This part of the circuit is working.
+L0_SAMP and N connect to pins 16 and 15 of the first ATM90E26: 
+![L0_SAMP_on_atm90e26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_diagram_for_L0_Samp.png)
