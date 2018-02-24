@@ -2,6 +2,9 @@
 
 ***
 Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
+***
+# Current Transformers
+We have been using [model SCT-013-000 YHDC Current Transformer](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/files/Yhdc_CT_Report_(Iss_6).pdf). 
  
 We learned the basics of circuit design for current measurements from [the Open Energy Monitor project](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino):
 ![OEM Current Sampling Using Arduino Circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Arduino_AC_current_input_A.png)
