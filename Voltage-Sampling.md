@@ -3,7 +3,7 @@
 
 The simplest thing to test is the voltage sampling.  Here is the schematic design:
 
-![Voltage Sampling Kicad Schematic ](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Voltage_sampling_Kicad_design.png)
+![Voltage Sampling Kicad Schematic ](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/5810b760da41e85713d6877d5f1c9292ff73b8a7/images/Voltage_sampling_Kicad_design.png)
 
 ***
 
