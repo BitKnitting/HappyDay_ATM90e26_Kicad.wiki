@@ -21,12 +21,7 @@ IP and IN connect to pins 10 and 11:
 For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small outer hole diameter (13mm).  The power wires coming into a house in North America have a hole diameter that is slightly bigger than 15mm (we measured our lines with a calliper):
 ![power wires coming into North American house](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Power_wires_coming_into_house.png)   
   The power comes into a house through two hot wires ("legs" L0 and L1), and a neutral (N). 
- 
-
-***
-
-***
-#Test 
+# Test 
 Our test setup included:
 * The [YHDC SCT-013-000](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/yhdc-ct-sensor-report).  We're using this one because it is common in DIY projects.  This particular CT has a current range of 0 to 100A.  (Most?) houses in NA can whip out up to 200A.  However, reading [comments on the Open Energy Monitor Forums](https://community.openenergymonitor.org/t/200-amp-current-sensors/3122) makes us think 100A max will be fine.  So for now, we'll continue using this CT.    
 * A splitter that we discussed in a [blog post](https://bitknitting.wordpress.com/2017/10/07/trying-out-the-atm90e26-featherwing/).  The CT is snapped onto one of the power lines.
