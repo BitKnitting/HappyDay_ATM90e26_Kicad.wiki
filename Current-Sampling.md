@@ -5,6 +5,10 @@ Current sampling involves two [CTs](https://learn.openenergymonitor.org/electric
 # Current Sampling Circuit
 :![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
 ***
+Two TRS 3.5mm audio jacks connect the CTs to the current sampling circuit:
+![TRS Jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/TRS_connector.png)
+## Burden Resistor
+[Tisham](https://github.com/whatnick?tab=repositories) noted to us:  *I designed the 12ohm multiplier resistor to be at the limit of the 600mV RMS input limit of the ATM90E26.*   Looking at the [calculator for secondary peak-current on Learn/OpenEnergyMonitor](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino), the maximum peak current coming from the CT should be 70mA.  This makes a peak-peak 141.4mA.  141.4mA * 12Ω = 1.7V peak-peak.  1.7Vpeak-peak =  .6Vrms ([here is the Vrms calculator we used](https://www.allaboutcircuits.com/tools/rms-voltage-calculator/)).  The calculation jives with the knowledge Tisham provided me.
 # Current Transformers
 For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small outer hole diameter (13mm).  The power wires coming into a house in North America have a hole diameter that is slightly bigger than 15mm (we measured our lines with a calliper):
 ![power wires coming into North American house](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Power_wires_coming_into_house.png)   
@@ -16,6 +20,8 @@ We're using the atm90e26 to read in current samples.  Pins 10 and 11 of the atm9
 
 Here is an image of the current sampling section in the Kicad schematic:
 ![Current Sampling section of Kicad schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/current_sampling_Kicad.png)
+***
+
 ***
 [Tisham](https://github.com/whatnick?tab=repositories) noted to us:  *I designed the 12ohm multiplier resistor to be at the limit of the 600mV RMS input limit of the ATM90E26.*   
   
