@@ -1,8 +1,16 @@
-<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
+<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 ***
-We use an Adafruit Feather as the microcontroller.  The Feather's job is to request energy readings over SPI and then send the readings to the web server using mqtt.  Our goal is to be able to support:
+# Feather as the Microcontroller
+Our current plan is to use an Adafruit Feather as the microcontroller.  The Feather's job is to request energy readings over SPI and then send the readings to the web server using mqtt.  We also wish to use:
+* CircuitPython for the firmware.  
+* [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
+  
+There is a challenge to using a Feather.  As of this writing, CircuitPython does not support Lora communication.  
+
+Our goal is to be able to plug-in either:
 * [LoRa Feather](https://www.adafruit.com/product/3178)
 * [Feather Huzzah](https://www.adafruit.com/product/2821)  
+## SPI Pins
   
 The PCB has holes laid out for an Adafruit feather:
 ![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_on_PCB.jpg)  
