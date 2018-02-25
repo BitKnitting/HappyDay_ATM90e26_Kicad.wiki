@@ -11,7 +11,9 @@ We are using the [SJ-3523-SMT-TR](http://www.cui.com/product/resource/sj-352x-sm
 ## Burden Resistor
 We base our design off of [Tisham's work](https://github.com/whatnick?tab=repositories).  Tisham noted to us:  *I designed the 12Ω multiplier resistor to be at the limit of the 600mV RMS input limit of the ATM90E26.*   Looking at the [calculator for secondary peak-current on Learn/OpenEnergyMonitor](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino), the maximum peak current coming from the CT should be 70mA.  This makes a peak-peak 141.4mA.  141.4mA * 12Ω = 1.7V peak-peak.  1.7Vpeak-peak =  .6Vrms ([here is the Vrms calculator we used](https://www.allaboutcircuits.com/tools/rms-voltage-calculator/)).  The calculation jives with the knowledge Tisham provided us.
 ## Samples
-IP_0 & IN_0 are the two measuring points
+IP_0 & IN_0 measure the voltage differential across the 12Ω R for the L0 leg.  IP_1 & IN_1 measure the voltage differential across the 12Ω R for the L1 leg.  
+  
+After the burden resistor, the circuit continues through a [low pass filter](https://en.wikipedia.org/wiki/Low-pass_filter) where R = 100Ω and C = .33µF.  The cutoff frequency is: 1/2πRC = 1/(2*3.14*100*0.00000033) = ~ 4.83KHz.  The filter will block out signals that are at a frequency of roughly 5KHz and above.
 # Current Transformers
 For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small outer hole diameter (13mm).  The power wires coming into a house in North America have a hole diameter that is slightly bigger than 15mm (we measured our lines with a calliper):
 ![power wires coming into North American house](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Power_wires_coming_into_house.png)   
