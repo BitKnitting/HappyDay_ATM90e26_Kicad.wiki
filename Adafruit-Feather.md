@@ -8,8 +8,8 @@ The job of the Microcontroller is to request energy readings over SPI and then s
 There is a challenge to using a Feather.  As of this writing, CircuitPython does not support Lora communication.  
 
 Our goal is to be able to plug-in either:
-* [LoRa Feather](https://www.adafruit.com/product/3178)
-* [Feather Huzzah](https://www.adafruit.com/product/2821)  
+* [LoRa Feather](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png)
+* [Feather Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  
 ## SPI Pins
   
 The PCB has holes laid out for an Adafruit feather:
