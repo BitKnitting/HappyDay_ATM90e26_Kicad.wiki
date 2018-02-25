@@ -6,7 +6,8 @@ Current sampling involves two [CTs](https://learn.openenergymonitor.org/electric
 :![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
 ***
 Two TRS 3.5mm audio jacks connect the CTs to the current sampling circuit:
-![TRS Jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/TRS_connector.png)
+![TRS Jack](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/TRS_connector.png)  
+We are using the [SJ-3523-SMT-TR](http://www.cui.com/product/resource/sj-352x-smt-series.pdf) jack.
 ## Burden Resistor
 We base our design off of [Tisham's work](https://github.com/whatnick?tab=repositories).  Tisham noted to us:  *I designed the 12Ω multiplier resistor to be at the limit of the 600mV RMS input limit of the ATM90E26.*   Looking at the [calculator for secondary peak-current on Learn/OpenEnergyMonitor](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/interface-with-arduino), the maximum peak current coming from the CT should be 70mA.  This makes a peak-peak 141.4mA.  141.4mA * 12Ω = 1.7V peak-peak.  1.7Vpeak-peak =  .6Vrms ([here is the Vrms calculator we used](https://www.allaboutcircuits.com/tools/rms-voltage-calculator/)).  The calculation jives with the knowledge Tisham provided us.
 ## Samples
