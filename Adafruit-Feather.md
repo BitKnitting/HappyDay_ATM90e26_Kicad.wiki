@@ -1,7 +1,7 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 ***
 # Feather as the Microcontroller
-Our current plan is to use an Adafruit Feather as the microcontroller.  The Feather's job is to request energy readings over SPI and then send the readings to the web server using mqtt.  We also wish to use:
+The job of the Microcontroller is to request energy readings over SPI and then send the readings to the web server using mqtt.  Our current plan is to use an Adafruit Feather as the microcontroller.    We also wish to use:
 * CircuitPython for the firmware.  
 * [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
   
