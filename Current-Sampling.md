@@ -1,7 +1,9 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY.  KNOW THE RISKS.  IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 
 ***
-Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
+Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit.
+# Current Sampling Circuit
+:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)
 ***
 # Current Transformers
 For testing, we have been using the [SCT-013-000 YHDC Current Transformer](https://www.seeedstudio.com/Non-invasive-AC-Current-Sensor-%28100A-max%29-p-547.html). The challenge with using this CT is the small outer hole diameter (13mm).  The power wires coming into a house in North America have a hole diameter that is slightly bigger than 15mm (we measured our lines with a calliper):
