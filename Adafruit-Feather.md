@@ -11,6 +11,7 @@ Our goal is to be able to plug-in either:
 * [LoRa Feather](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png)
 * [Feather Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  
 ## SPI Pins
+Both feathers use the same pins for MISO, MOSI, and SCK.  The Huzzah is the least flexible in pins that can be used for
   
 The PCB has holes laid out for an Adafruit feather:
 ![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_on_PCB.jpg)  
