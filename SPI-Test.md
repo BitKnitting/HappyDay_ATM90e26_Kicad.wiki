@@ -15,7 +15,7 @@ All files can be found at [this GitHub site](https://github.com/BitKnitting/Happ
 ```
 cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
 cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
-cp -X simpletest.py /Volumes/CIRCUITPY/lib  
+cp -X simpletest.py /Volumes/CIRCUITPY 
 ```
 ## Test app
 We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
