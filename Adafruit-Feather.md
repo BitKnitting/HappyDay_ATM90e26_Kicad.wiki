@@ -7,8 +7,9 @@ We use either the Adafruit Feather Huzzah or LoRa to send/receive energy reading
 ## Firmware
 We are using Circuit Python.  Steps we took to install on our Feather:
 * Plug the Feather into our Mac's USB port. **NOTE: DO NOT PLUG THE FEATHER INTO THE ENERGY MONITOR**
-* Download [the latest stable build of Circuit Python](https://github.com/adafruit/circuitpython/releases)
-* Install Circuit Python onto the Feather.
+* Download [the latest stable build of Circuit Python](https://github.com/adafruit/circuitpython/releases).  We used 2.2.3.  
+* Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
+* Restart the Feather.
  
 * [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
   
