@@ -1,0 +1,45 @@
+<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
+***
+
+We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.  Install steps are given in the [Getting Readings page](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Getting-Readings).
+
+The install steps include:
+* Download the latest stable bin.  We downloaded 2.2.3.
+* Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
+* Restart the Feather.  
+* At this point in time, the amount of Flash on the Feather is limited.  Because the Mac OS's File Finder adds a bunch of "goo files," it is a good idea to stop the Mac from this madness:
+  *  ls -l /Volumes  
+mdutil -i off /Volumes/CIRCUITPY  
+cd /Volumes/CIRCUITPY  
+rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
+mkdir .fseventsd  
+touch .fseventsd/no_log .metadata_never_index .Trashes 
+* create a lib directory on the CIRCUITPY volume:
+'''mkdir /Volumes/CIRCUITPY/lib'''
+* Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
+cp -X foo.mpy /Volumes/CIRCUITPY  
+cp -rX folder_to_copy /Volumes/CIRCUITPY   
+## Circuit Python Libraries  
+Two libraries are needed:
+* spi_device.mpy 
+* HappyDay_atm90e26.mpy  
+The libries can be found at [this GitHub location](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython).   
+  
+Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
+mkdir /Volumes/CIRCUITPY/lib  
+cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
+cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
+## Test app
+We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
+cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
+renaming the file main.py so that it will run on boot.
+We ran  as [a saleae logic analyzer](https://www.saleae.com/) captured the SPI traffic.
+***
+![Logic analyzer error](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Logic_analyzer_error.png)
+
+  
+
+
+ 
+
+  
