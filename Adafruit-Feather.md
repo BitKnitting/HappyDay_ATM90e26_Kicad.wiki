@@ -11,12 +11,14 @@ We are using Circuit Python.  Steps we took to install on our Feather:
 * Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
 * Restart the Feather.
 * At this point in time, the amount of Flash on the Feather is limited.  Because the Mac OS's File Finder adds a bunch of "goo files," it is a good idea to stop the Mac from this madness:
-  *  ls -l /Volumes  
+```
+ls -l /Volumes  
 mdutil -i off /Volumes/CIRCUITPY  
 cd /Volumes/CIRCUITPY  
 rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
 mkdir .fseventsd  
 touch .fseventsd/no_log .metadata_never_index .Trashes 
+```
 * create a lib directory on the CIRCUITPY volume:  
 `mkdir /Volumes/CIRCUITPY/lib`
 * copy [spi_device.mpy and HappyDay_atm90e26.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython) to /Volumes/CIRCUITPY/lib
