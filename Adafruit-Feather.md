@@ -10,6 +10,16 @@ We are using Circuit Python.  Steps we took to install on our Feather:
 * Download [the latest stable build of Circuit Python](https://github.com/adafruit/circuitpython/releases).  We used 2.2.3.  
 * Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
 * Restart the Feather.
+* At this point in time, the amount of Flash on the Feather is limited.  Because the Mac OS's File Finder adds a bunch of "goo files," it is a good idea to stop the Mac from this madness:
+  *  ls -l /Volumes  
+mdutil -i off /Volumes/CIRCUITPY  
+cd /Volumes/CIRCUITPY  
+rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
+mkdir .fseventsd  
+touch .fseventsd/no_log .metadata_never_index .Trashes 
+* Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
+cp -X foo.mpy /Volumes/CIRCUITPY  
+cp -rX folder_to_copy /Volumes/CIRCUITPY   
  
 * [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
   
@@ -40,6 +50,8 @@ cd /Volumes/CIRCUITPY
 rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
 mkdir .fseventsd  
 touch .fseventsd/no_log .metadata_never_index .Trashes 
+* create a lib directory on the CIRCUITPY volume:
+'''mkdir /Volumes/CIRCUITPY/lib'''
 * Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
 cp -X foo.mpy /Volumes/CIRCUITPY  
 cp -rX folder_to_copy /Volumes/CIRCUITPY   
