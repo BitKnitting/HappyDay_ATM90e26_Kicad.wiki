@@ -21,7 +21,8 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 `mkdir /Volumes/CIRCUITPY/lib`
 * copy [spi_device.mpy and HappyDay_atm90e26.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython) to /Volumes/CIRCUITPY/lib
   * Use the command line to copy files with either one of these:
-```cp -X foo.mpy /Volumes/CIRCUITPY  
+```
+cp -X foo.mpy /Volumes/CIRCUITPY  
 cp -rX folder_to_copy /Volumes/CIRCUITPY   
 ```
  
