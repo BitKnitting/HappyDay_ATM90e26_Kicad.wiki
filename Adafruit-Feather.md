@@ -1,9 +1,7 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 ***
 # Feather as the Microcontroller
-We use either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  or [LoRa](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png) to send/receive energy readings from the two atm90e26's.  
-LoRa Feather](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png)
-* [Feather Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  
+We use either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  or [LoRa](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png) to send/receive energy readings from the two atm90e26's.   
 **CHALLENGE: CircuitPython currently does not have a LoRa library.**  
 **CHALLENGE: TBD: LoRa gateway for the Raspberry Pi.**
 ## Firmware
