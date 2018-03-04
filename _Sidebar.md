@@ -14,5 +14,4 @@
 * [Getting Readings](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Getting-Readings)
   * [SPI Test]()
 * [ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/ATM90E26)
-* SPI
 * [Adafruit Feather](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Adafruit-Feather)
