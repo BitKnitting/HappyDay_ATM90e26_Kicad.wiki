@@ -4,10 +4,12 @@
 We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.  Install steps are given in the [Getting Readings page](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Getting-Readings).
 ## Circuit Python files
 The files to copy onto the Feather include:
-* Test app - [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py)  
-* SPI device library - [spi_device.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
-* ATM90E26 library - [HappyDay_atm90e26.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
-  * Note we wrote up details on the ATM90E26 library on [this blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/).
+* Test app - simpletest.py
+* SPI device library 
+* ATM90E26 library 
+  * Note we wrote up details on the ATM90E26 library on [this blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/).   
+   
+All files can be found at [this GitHub site](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
   
   
 Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
