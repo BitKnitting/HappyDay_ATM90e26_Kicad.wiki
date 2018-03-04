@@ -12,10 +12,11 @@ The files to copy onto the Feather include:
 All files can be found at [this GitHub site](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
   
   
-Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
-mkdir /Volumes/CIRCUITPY/lib  
+```
 cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
 cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
+cp -X simpletest.py /Volumes/CIRCUITPY/lib  
+```
 ## Test app
 We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
 cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
