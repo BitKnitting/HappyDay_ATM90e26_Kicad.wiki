@@ -1,8 +1,8 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 ***
 # Feather as the Microcontroller
-We use either the Adafruit Feather Huzzah or LoRa to send/receive energy readings from the two atm90e26's.
-**CHALLENGE: CircuitPython currently does not have a LoRa library.**
+We use either the Adafruit Feather Huzzah or LoRa to send/receive energy readings from the two atm90e26's.  
+**CHALLENGE: CircuitPython currently does not have a LoRa library.**  
 **CHALLENGE: TBD: LoRa gateway for the Raspberry Pi.**
 ## Firmware
 We are using Circuit Python.  Steps we took to install on our Feather:
