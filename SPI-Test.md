@@ -2,28 +2,13 @@
 ***
 
 We used [Circuit Python](https://github.com/adafruit/circuitpython/releases) to test sending / receiving from the Feather to the atm90e26.  Install steps are given in the [Getting Readings page](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Getting-Readings).
-
-The install steps include:
-* Download the latest stable bin.  We downloaded 2.2.3.
-* Put the Feather in Boot mode and install CircuitPython on the Feather using [BOSSA](https://github.com/shumatech/BOSSA).
-* Restart the Feather.  
-* At this point in time, the amount of Flash on the Feather is limited.  Because the Mac OS's File Finder adds a bunch of "goo files," it is a good idea to stop the Mac from this madness:
-  *  ls -l /Volumes  
-mdutil -i off /Volumes/CIRCUITPY  
-cd /Volumes/CIRCUITPY  
-rm -rf .{,_.}{fseventsd,Spotlight-V*,Trashes}  
-mkdir .fseventsd  
-touch .fseventsd/no_log .metadata_never_index .Trashes 
-* create a lib directory on the CIRCUITPY volume:
-'''mkdir /Volumes/CIRCUITPY/lib'''
-* Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
-cp -X foo.mpy /Volumes/CIRCUITPY  
-cp -rX folder_to_copy /Volumes/CIRCUITPY   
-## Circuit Python Libraries  
-Two libraries are needed:
-* spi_device.mpy 
-* HappyDay_atm90e26.mpy  
-The libries can be found at [this GitHub location](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython).   
+## Circuit Python files
+The files to copy onto the Feather include:
+* Test app - [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py)  
+* SPI device library - [spi_device.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
+* ATM90E26 library - [HappyDay_atm90e26.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
+  * Note we wrote up details on the ATM90E26 library on [this blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/).
+  
   
 Copy the files  into the /lib folder of the /Volumes/CIRCUITPY:  
 mkdir /Volumes/CIRCUITPY/lib  
