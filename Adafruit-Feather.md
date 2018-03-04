@@ -39,10 +39,10 @@ Our goal is to be able to plug-in either:
 Both feathers use the same pins for MISO, MOSI, and SCK.  The Huzzah is the least flexible in pins that can be used for
   
 The PCB has holes laid out for an Adafruit feather:
-![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_on_PCB.jpg)  
+![Feather on PCB](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_on_PCB.jpg)  
   
 Here is an image of the pin out from the schematic:
-![Feather pins from Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Feather_pins_Schematic.png)
+![Feather pins from Schematic](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_pins_Schematic.png)
 ***
 # Feather SPI TEST
 ## Circuit Python
