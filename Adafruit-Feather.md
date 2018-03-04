@@ -20,6 +20,8 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 * Use the command line (NOT the finder) to copy files with these easy-to-forget commands:  
 cp -X foo.mpy /Volumes/CIRCUITPY  
 cp -rX folder_to_copy /Volumes/CIRCUITPY   
+* create a lib directory on the CIRCUITPY volume:  
+'''mkdir /Volumes/CIRCUITPY/lib'''
  
 * [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
   
