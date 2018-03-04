@@ -15,13 +15,14 @@ All files can be found at [this GitHub site](https://github.com/BitKnitting/Happ
 ```
 cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
 cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
-cp -X simpletest.py /Volumes/CIRCUITPY 
+cp -X simpletest.py /Volumes/CIRCUITPY/main.py
 ```
-## Test app
+## Logic Analyzer
+We set up [a saleae logic analyzer](https://www.saleae.com/) to capture the SPI traffic.
 We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
 cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
 renaming the file main.py so that it will run on boot.
-We ran  as [a saleae logic analyzer](https://www.saleae.com/) captured the SPI traffic.
+
 ***
 ![Logic analyzer error](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Logic_analyzer_error.png)
 
