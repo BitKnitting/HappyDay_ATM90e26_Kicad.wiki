@@ -17,12 +17,10 @@ cp -X spi_device.mpy /Volumes/CIRCUITPY/lib
 cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
 cp -X simpletest.py /Volumes/CIRCUITPY/main.py
 ```
-** *NOTE: copied simpletest to main so that the script will run when the Feather is rebooted.* **
+**NOTE: copied simpletest to main so that the script will run when the Feather is rebooted.**
 ## Logic Analyzer
 We set up [a saleae logic analyzer](https://www.saleae.com/) to capture the SPI traffic.
-We copied [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py):  
-cp -X simpletest.py /Volumes/CIRCUITPY/main.py  
-renaming the file main.py so that it will run on boot.
+![RFM69 pinout](https://cdn-learn.adafruit.com/assets/assets/000/046/255/medium640/feather_Feather_M0_RFM95_v1.2-1.png)
 
 ***
 ![Logic analyzer error](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/version_B/images/Logic_analyzer_error.png)
