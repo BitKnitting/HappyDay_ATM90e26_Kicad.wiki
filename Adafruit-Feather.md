@@ -21,16 +21,16 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 ```
 * create a lib directory on the CIRCUITPY volume:  
 `mkdir /Volumes/CIRCUITPY/lib`
-* copy [spi_device.mpy and HappyDay_atm90e26.mpy](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython) to /Volumes/CIRCUITPY/lib
-  * Use the command line to copy files with either one of these:
-```
-cp -X foo.mpy /Volumes/CIRCUITPY  
-cp -rX folder_to_copy /Volumes/CIRCUITPY   
-```
- 
-* [Lora](https://www.lora-alliance.org/) and/or wifi to communicate with the server.    
-  
-There is a challenge to using a Feather.  As of this writing, CircuitPython does not support Lora communication.  
+* follow the [SPI test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/SPI-Test) steps.
+
+
+
+
+
+
+
+
+Feather.  As of this writing, CircuitPython does not support Lora communication.  
 
 Our goal is to be able to plug-in either:
 * [LoRa Feather](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png)
