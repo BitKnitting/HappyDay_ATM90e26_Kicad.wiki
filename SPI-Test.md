@@ -7,7 +7,7 @@ The files to copy onto the Feather include:
 * Test app - simpletest.py
 * SPI device library 
 * ATM90E26 library 
-  * Note we wrote up details on the ATM90E26 library on [this blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/).   
+  * [This blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/) details our ATM90E26 Circuit Python library.   
    
 All files can be found at [this GitHub site](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
   
