@@ -14,10 +14,16 @@ will work with either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.c
 # SPI
 We talk to the atm90e26 using SPI. 
 ## CS Pins
-We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  The choices of pins for CS 0 and CS 1 are limited by the Huzzah.  The only pins available on the Huzzah are pins 2, 15, and 0  
+We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  The choices of pins for CS 0 and CS 1 
+are limited by the Huzzah.  
+### Feather Huzzah Pins
+The only pins available on the Huzzah are pins 2, 15, and 0  
 (NOTE: There is a trade-off using pin 0 and pin 2.  Pin 0 is also mapped to the red LED).
   ![Huzzah SPI Pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_HUZZAH.png)
 
+### Feather RFM9x and RFM69 Pins
+![RFM9X SPI pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_RFM9X.png)  
+  
 ## Firmware
 We are using Circuit Python.  Steps we took to install on our Feather:
 * Plug the Feather into our Mac's USB port. **NOTE: DO NOT PLUG THE FEATHER INTO THE ENERGY MONITOR**
