@@ -13,4 +13,5 @@
 ### Metering & mqtt
 * [ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/ATM90E26)
 * [Adafruit Feather](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Adafruit-Feather)
+* [Firmware](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Firmware)
   * [SPI Test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/SPI-Test)
