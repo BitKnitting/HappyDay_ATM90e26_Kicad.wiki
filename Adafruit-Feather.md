@@ -14,15 +14,18 @@ will work with either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.c
 # SPI
 We talk to the atm90e26 using SPI. 
 ## CS Pins
-The pins chosen are based on the layouts of the Feather Huzzah and Feather LoRa.  We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  The choices of pins for CS 0 and CS 1 
-are limited by the Huzzah.  
+The pins chosen are based on the layouts of the Feather Huzzah and Feather LoRa.  We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  This is the reason for the CS pin choices in the above portion of the schematic.  
+The choices of pins for CS 0 and CS 1 are limited by the Huzzah.  
 ### Feather Huzzah Pins
 The only pins available on the Huzzah are pins 2, 15, and 0  
 (NOTE: There is a trade-off using pin 0 and pin 2.  Pin 0 is also mapped to the red LED).
   ![Huzzah SPI Pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_HUZZAH.png)
 
 ### Feather RFM9x and RFM69 Pins
-![RFM9X SPI pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_RFM9X.png)  
+![RFM9X SPI pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_RFM9X.png) 
+#### Care When Using SPI
+[Adafruit's pinout documentation for the RFMX Feathers](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/pinouts#rfm-slash-semtech-radio-module) notes:  
+**The CS pin (#8) does not have a pullup built in so be sure to set this pin HIGH when not using the radio!**
   
 ## Firmware
 We are using Circuit Python.  Steps we took to install on our Feather:
