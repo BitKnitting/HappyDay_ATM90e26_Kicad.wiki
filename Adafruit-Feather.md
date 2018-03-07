@@ -8,7 +8,7 @@ This image shows the circuit surrounding the headers where the Feather is insert
 
 will work with either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  or [LoRa](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png) to send/receive energy readings from the two atm90e26's.   
 **CHALLENGE: CircuitPython currently does not have a LoRa library.**  
-* Wait a minute...what's this? [adafruit-circuitpython-feather_m0_rfm9x-2.2.3.bin](https://github.com/adafruit/circuitpython/releases/)
+* Wait a minute...what's this? [adafruit-circuitpython-feather_m0_rfm9x-2.2.3.bin](https://github.com/adafruit/circuitpython/releases/)   
 **CHALLENGE: TBD: LoRa gateway for the Raspberry Pi.**
 # SPI
 We talk to the atm90e26 using SPI. 
