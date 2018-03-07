@@ -2,10 +2,7 @@
 ***
 # Feather as the Microcontroller
 This image shows the circuit surrounding the headers where the Feather is inserted on the energy monitor:![Feather Headers](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_Headers_on_schematic.png)  
-* The USEL pin (pin 12) is set to GND.  From [p. 8 of the data sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf):   
-**USEL: UART/SPI Interface Selection**  
-High: UART interface  
-Low: SPI interface   
+ 
 
 
 
