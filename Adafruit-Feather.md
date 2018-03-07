@@ -8,9 +8,8 @@ We use either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.com/asset
 # SPI
 We talk to the atm90e26 using SPI. 
 ## CS Pins
-We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  The choices of pins for CS 0 and CS 1 are limited by the Huzzah.  The only pins available on the Huzzah are pins 2, 15, and 0.  
-  
-The Feather Huzzah maps these pins:![Huzzah SPI Pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_HUZZAH.png)
+We want to "plug and play" either the Feather Huzzah or the Feather LoRa.  The choices of pins for CS 0 and CS 1 are limited by the Huzzah.  The only pins available on the Huzzah are pins 2, 15, and 0: 
+  ![Huzzah SPI Pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_HUZZAH.png)
 
 ## Firmware
 We are using Circuit Python.  Steps we took to install on our Feather:
