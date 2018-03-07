@@ -19,7 +19,7 @@ cp -X simpletest.py /Volumes/CIRCUITPY/main.py
 ```
 **NOTE: copied simpletest to main so that the script will run when the Feather is rebooted.**
 ## Logic Analyzer
-We set up [a saleae logic analyzer](https://www.saleae.com/) to capture the SPI traffic.
+We set up [a saleae logic analyzer](https://www.saleae.com/) to capture SPI traffic.
 
 
   
