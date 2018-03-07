@@ -1,7 +1,12 @@
 <img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.
 ***
 # Feather as the Microcontroller
-The headers on the energy monitors:![Feather Headers](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_Headers_on_schematic.png)
+This image shows the circuit surrounding the headers where the Feather is inserted on the energy monitor:![Feather Headers](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_Headers_on_schematic.png)  
+* The USEL pin (pin 12) is set to GND.  From [p. 8 of the data sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf): 
+**USEL: UART/SPI Interface Selection**  
+High: UART interface  
+Low: SPI interface   
+
 
 
 will work with either the Adafruit Feather [Huzzah](https://cdn-learn.adafruit.com/assets/assets/000/046/249/large1024/adafruit_products_Huzzah_ESP8266_Pinout_v1.2-1.png)  or [LoRa](https://cdn-learn.adafruit.com/assets/assets/000/046/255/large1024/feather_Feather_M0_RFM95_v1.2-1.png) to send/receive energy readings from the two atm90e26's.   
