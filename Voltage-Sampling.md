@@ -8,6 +8,10 @@ The upper part of the voltage divider used to scale the voltage has four resisto
 ***
 
 L0_SAMP and N connect to pins 16 and 15 of the first ATM90E26: 
-![L0_SAMP_on_atm90e26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_diagram_for_L0_Samp.png)
+![L0_SAMP_on_atm90e26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_diagram_for_L0_Samp.png)  
+From [p. 8 of the data sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf):   
+**VP: Positive Input for Voltage**  
+**VN: Negative Input for Voltage**  
+These pins are differential inputs for voltage. Input range is 120μVrms~600mVrms.
 ***
 The other ATM90E26 has a similar circuit design for L1_SAMP.
