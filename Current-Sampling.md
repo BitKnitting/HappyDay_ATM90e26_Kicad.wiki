@@ -3,7 +3,7 @@
 ***
 Current sampling involves two [CTs](https://learn.openenergymonitor.org/electricity-monitoring/ct-sensors/introduction) connected to the Energy Monitor's current sampling circuit.
 # Current Sampling Circuit
-:![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)  
+![Kicad current sampling circuit](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/current_sampling_Kicad.png)  
 From [p. 8 of the data sheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf):   
 **I1P: Positive Input for L Line Current**  
 **I1N: Negative Input for L Line Current**  
