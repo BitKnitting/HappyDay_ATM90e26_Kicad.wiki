@@ -6,3 +6,5 @@ Hardware: Feather M0 RFM69HCW + Whatnick's [ATM90E26 FeatherWing](https://www.ti
 Make sure the CS pin is set up correctly.  This gets confusing because the ATM90E26 Featherwing is targeted for the Huzzah.  As we noted in [our discussion about Feathers](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Adafruit-Feather), the Huzzah is restricted on what pins can be used for CS.  The ATM90E26 further restricts this via a jumper on the back.  For testing, we used the ATM90E26 Featherwing with CS jumpered to use pin 15 on the Huzzah.  Pin 15 corresponds to pin 10 on the RFM69HCW Feather.  The energy monitor's schematic shows this pin is used for CS 0.
 ### Setup: CircuitPython
 * Follow [the CircuitPython install instructions](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Firmware)
+* Open up a screen
+  * Open a terminal window.  Find the connected feather using the command `ls /dev/tty.usb*`
