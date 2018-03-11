@@ -12,4 +12,6 @@ Make sure the CS pin is set up correctly.  This gets confusing because the ATM90
 * Get to the REPL prompt.
 * Paste the contents of [simpletest.py](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython/blob/master/simpletest.py) into REPL.
 ### Results
-With just the ATM90E26 Featherwing and RFM69HCW Feather, we received the following: `system status: 0x31 meter status: 0x0`
+With just the ATM90E26 Featherwing and RFM69HCW Feather, we received the following: `system status: 0x0 meter status: 0x0`  
+
+YIPPEE!  The Featherwing talks to the RFM69HCW over SPI.
