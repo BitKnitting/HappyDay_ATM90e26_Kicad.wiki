@@ -8,3 +8,4 @@ Make sure the CS pin is set up correctly.  This gets confusing because the ATM90
 * Follow [the CircuitPython install instructions](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Firmware)
 * Open up a screen
   * Open a terminal window.  Find the connected feather using the command `ls /dev/tty.usb*`
+  * use the connected feather's device name in the screen command, eg.: '$ screen /dev/tty.usbmodem1411 -baudrate:115200`
