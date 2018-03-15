@@ -16,7 +16,12 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 ```
 * create a lib directory on the CIRCUITPY volume:  
 `mkdir /Volumes/CIRCUITPY/lib`
-* follow the [SPI test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/SPI-Test) steps.
+* copy over the libs to talk to the ATM90E26 over SPI.  The files can be found at [this GitHub site](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
+  * Test app - simpletest.py
+  * SPI device library 
+  * ATM90E26 library 
+    * [This blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/) details our ATM90E26 Circuit Python library.   
+   
 
 
 
