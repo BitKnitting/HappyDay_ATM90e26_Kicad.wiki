@@ -1,5 +1,6 @@
-<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK.  
-# Circuit Python
+<img src="https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/danger-diy-electricity.png" width="100"  />DANGER! THIS SECTION INVOLVES INTERACTING WITH HIGH VOLTAGE ELECTRICITY. KNOW THE RISKS. IF YOU ARE WORKING ON THIS HARDWARE, YOU ARE DOING SO AT YOUR OWN RISK. 
+***
+
 We are using Circuit Python.  Steps we took to install on our Feather:
 * Plug the Feather into our Mac's USB port. **NOTE: DO NOT PLUG THE FEATHER INTO THE ENERGY MONITOR**
 * Download [the latest stable build of Circuit Python](https://github.com/adafruit/circuitpython/releases).  We used 2.2.3.  **Note: We are testing with a Feather RFM69 since it was "laying around."**
