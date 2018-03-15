@@ -18,10 +18,14 @@ touch .fseventsd/no_log .metadata_never_index .Trashes
 * create a lib directory on the CIRCUITPY volume:  
 `mkdir /Volumes/CIRCUITPY/lib`
 * copy over the libs to talk to the ATM90E26 over SPI.  The files can be found at [this GitHub site](https://github.com/BitKnitting/HappyDay_ATM90e26_CircuitPython)
-  * Test app - simpletest.py
-  * SPI device library 
-  * ATM90E26 library 
-    * [This blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/) details our ATM90E26 Circuit Python library.   
+```
+cp -X spi_device.mpy /Volumes/CIRCUITPY/lib  
+cp -X HappyDay_ATM90e26.mpy /Volumes/CIRCUITPY/lib  
+cp -X simpletest.py /Volumes/CIRCUITPY/main.py
+```
+**NOTE: copied simpletest to main so that the script will run when the Feather is rebooted.**  
+  
+**NOTE: [This blog post](https://bitknitting.wordpress.com/2017/10/31/using-circuit-python-on-the-feather-huzzah/) details our ATM90E26 Circuit Python library.   
 # Try It Out
 * Find out what port the Feather is on: `$ ls /dev/tty.usb*`
 For example, ours returned `/dev/tty.usbmodem14231`
