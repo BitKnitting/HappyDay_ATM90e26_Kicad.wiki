@@ -29,4 +29,7 @@ The only pins available on the Huzzah are pins 2, 15, and 0
 ## MISO, MOSI, SCLK Pins
 These pins are identical on both the Huzzah and the RFM9X/69.
 ![MISO, MOSI, SCKL pins on Feather](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/Feather_MISO_MOSI_SCKL.png)
+* MISO - 4th pin from the bottom left side.
+* MOSI - 5th pin up.
+* SCKL - 6th pin up.
   
