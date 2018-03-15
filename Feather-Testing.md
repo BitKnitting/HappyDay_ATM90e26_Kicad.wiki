@@ -1,5 +1,8 @@
 ## Can an RFM69HCW Featherwing Talk to the ATM90E26?
 Our design is based on  Whatnick's [ATM90E26 FeatherWing](https://www.tindie.com/products/whatnick/atm90e26-featherwing/).  Whatnick's design assumes a Feather Huzzah.  We have not tested with an RFM69HCW Feather.  This test will let us know if there are any challenges using an RFM69HCW instead of the Huzzah Feather for our microcontroller.
+***
+**IMPORTANT!** [Adafruit's pinout documentation for the RFMX Feathers](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/pinouts#rfm-slash-semtech-radio-module) notes:  
+**The CS pin (#8) does not have a pull-up built in so be sure to set this pin HIGH when not using the radi
 
 Hardware: Feather M0 RFM69HCW + Whatnick's [ATM90E26 FeatherWing](https://www.tindie.com/products/whatnick/atm90e26-featherwing/)  
 ### Setup: CS0  
