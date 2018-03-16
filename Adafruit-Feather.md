@@ -38,7 +38,7 @@ The SPI diagram from the [atm90e26 datasheet](http://ww1.microchip.com/downloads
 ![SPI MODE ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_SPI_FIGURE_3.png)
 SCLK idles HIGH, transitioning to LOW when the CS pin is set to LOW.  The CS pin is set to LOW when data is to be transferred by MISO/MOSI.  This means the ATM90E26 has POLARITY = 1.   
   
-As [noted by Elliot]((https://hackaday.com/2016/07/01/what-could-go-wrong-spi/), phase describes whether the data is going to be read on the first clock transition (phase = 0) or the second (phase = 1). 
+As [noted by Elliot](https://hackaday.com/2016/07/01/what-could-go-wrong-spi/), phase describes whether the data is going to be read on the first clock transition (phase = 0) or the second (phase = 1). 
 
 Using a table Elliot had in his article:
 ![Elliot's SPI table from Hackaday article](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_CPOL_CPHA_FROM_HACKADAY_ARTICLE.png)
