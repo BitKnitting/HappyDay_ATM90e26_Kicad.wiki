@@ -32,4 +32,8 @@ These pins are identical on both the Huzzah and the RFM9X/69.
 * MISO - 4th pin from the bottom left side.
 * MOSI - 5th pin up.
 * SCKL - 6th pin up.
+## Polarity
+The SPI diagram from the [patm90e26 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf) section 4.1.1:
+![SPI MODE ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_SPI_FIGURE_3.png)
+
   
