@@ -36,7 +36,7 @@ These pins are identical on both the Huzzah and the RFM9X/69.
 (NOTE: We found [Elliot Williams' Hackaday article on SPI](https://hackaday.com/2016/07/01/what-could-go-wrong-spi/) to be useful).
 The SPI diagram from the [atm90e26 datasheet](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-46002-SE-M90E26-Datasheet.pdf) section 4.1.1:
 ![SPI MODE ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/ATM90E26_SPI_FIGURE_3.png)
-SCLK idles HIGH, transitioning to LOW when the CS pin is set to LOW.  The CS pin is set to LOW when data is to be transferred by MISO/MOSI.  This means the ATM90E26 must have POLARITY = 1.   
+SCLK idles HIGH, transitioning to LOW when the CS pin is set to LOW.  The CS pin is set to LOW when data is to be transferred by MISO/MOSI.  This means the ATM90E26 has POLARITY = 1.   
   
 As [noted by Elliot]((https://hackaday.com/2016/07/01/what-could-go-wrong-spi/), phase describes whether the data is going to be read on the first clock transition (phase = 0) or the second (phase = 1). 
 
