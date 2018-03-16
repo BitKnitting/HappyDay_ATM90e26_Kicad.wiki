@@ -22,8 +22,10 @@ The only pins available on the Huzzah are pins 2, 15, and 0
   ![Huzzah SPI Pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_HUZZAH.png)
 
 ### Feather RFM9x and RFM69 Pins
+***
 **Important!** [Adafruit's pinout documentation for the RFMX Feathers](https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/pinouts#rfm-slash-semtech-radio-module) notes:  **The CS pin (#8) does not have a pull-up built in so be sure to set this pin HIGH when not using the radio!**
 ![RFM9X SPI pins](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/blob/master/images/SPI_pins_RFM9X.png) 
+***
 
 
 ## MISO, MOSI, SCLK Pins
