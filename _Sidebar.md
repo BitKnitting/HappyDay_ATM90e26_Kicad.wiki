@@ -10,9 +10,3 @@
   * [Current](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Current-Sampling)
 * [ATM90E26](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/ATM90E26)
 * [Adafruit Feather](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Adafruit-Feather)
-## Firmware
-
-* [Circuit Python](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Circuit-Python)
-* [Tests](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/Feather-Testing)
-
-  * [SPI Test](https://github.com/BitKnitting/HappyDay_ATM90e26_Kicad/wiki/SPI-Test)
